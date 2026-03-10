@@ -1,0 +1,32 @@
+[
+{
+"name":"Fire Dragon",
+"power":40,
+"defense":20,
+"image":"images/download.jpg"
+},
+{
+"name":"Ice Wizard",
+"power":30,
+"defense":30,
+"image":"images/download-3.jpg"
+},
+{
+"name":"Thunder Knight",
+"power":35,
+"defense":25,
+"image":"images/download-2.jpg"
+},
+{
+"name":"Shadow Assassin",
+"power":45,
+"defense":15,
+"image":"images/download-6.jpg"
+},
+{
+"name":"Stone Guardian",
+"power":25,
+"defense":40,
+"image":"images/download-1.jpg"
+}
+]

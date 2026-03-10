@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Card Battle Game</title>
+<link rel="stylesheet" href="project.css">
+</head>
+
+<body>
+
+<h1>⚔️ Card Battle Game</h1>
+
+<div class="health-container">
+
+<div>
+<h3>Player Health</h3>
+<div class="health-bar">
+<div id="playerHealth"></div>
+</div>
+</div>
+
+<div>
+<h3>AI Health</h3>
+<div class="health-bar">
+<div id="aiHealth"></div>
+</div>
+</div>
+
+</div>
+
+
+<div class="battle-area">
+
+<div class="card-area">
+<h2>Your Card</h2>
+<div id="playerCard" class="card"></div>
+</div>
+
+<div class="card-area">
+<h2>AI Card</h2>
+<div id="aiCard" class="card"></div>
+</div>
+
+</div>
+
+
+<div class="buttons">
+
+<button onclick="attack()">Attack</button>
+<button onclick="defend()">Defend</button>
+<button onclick="special()">Special Move</button>
+<button onclick="drawCard()">Draw Card</button>
+
+</div>
+
+
+<div class="scoreboard">
+
+<h2>Score: <span id="score">0</span></h2>
+
+</div>
+
+
+<div class="leaderboard">
+
+<h2>Leaderboard</h2>
+<ul id="leaderboard"></ul>
+
+</div>
+
+
+<script src="project.js"></script>
+
+</body>
+</html>
